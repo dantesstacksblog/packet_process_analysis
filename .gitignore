@@ -1,0 +1,85 @@
+# ===============================
+# Go build artifacts
+# ===============================
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Binaries
+main
+app
+bin/
+dist/
+
+# Test binaries
+*.test
+
+# Coverage reports
+*.out
+coverage/
+coverage.txt
+
+# ===============================
+# Go modules
+# ===============================
+go.work
+go.work.sum
+
+# Vendor (ignore if not vendoring)
+vendor/
+
+# ===============================
+# Environment / secrets
+# ===============================
+.env
+.env.*
+*.secret
+*.key
+*.pem
+
+# ===============================
+# Logs & runtime data
+# ===============================
+*.log
+logs/
+tmp/
+tmp/**
+
+# ===============================
+# OS / Editor junk
+# ===============================
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+!.vscode/settings.json
+
+# JetBrains
+.idea/
+
+# Vim / Nano swap files
+*.swp
+*.swo
+*~
+
+# ===============================
+# Docker
+# ===============================
+docker-compose.override.yml
+
+# ===============================
+# Database
+# ===============================
+*.db
+*.sqlite
+*.sqlite3
+
+# ===============================
+# Packet capture artifacts
+# ===============================
+*.pcap
+*.pcapng
+captures/
